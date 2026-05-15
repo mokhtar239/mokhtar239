@@ -1,16 +1,12 @@
-## Hi there 👋
-
-<!--
-**mokhtar239/mokhtar239** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 <h1 align="center">Hi there, I'm Mohamed 👋</h1>
 
 <p align="center">
-  <b>Backend Engineer • Distributed Systems Enthusiast • CS Student @ Cairo University</b>
+  <b>Backend Engineer • Competitive Programmer • CS Student @ Cairo University</b>
 </p>
 
 <p align="center">
+  <a href="https://leetcode.com/u/mohamed_mokhtar_ibrahem/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <a href="https://codeforces.com/profile/Mohamed.Mokhtar"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
@@ -21,10 +17,31 @@ Here are some ideas to get you started:
 
 - 🎓 3rd-year Information Technology student at **FCAI, Cairo University**
 - 🛠️ Building production-grade backend systems with **NestJS**, **Node.js**, and **microservices**
-- 📡 Currently working on an **Event-Driven Notification Engine** (RabbitMQ, Redis, BullMQ, multi-channel delivery)
-- 📚 Reading *Designing Data-Intensive Applications* and *Building Microservices*
+- 🏆 **Competitive Programmer** — solved **1500+ problems** across platforms
+- 📚 Strong foundation in **Data Structures, Algorithms, OOP, and Design Patterns**
+- 📡 Currently working on an **Event-Driven Notification Engine** (RabbitMQ, Redis, BullMQ)
 - 🎯 Targeting **remote backend / software engineering** roles
-- 🧠 Always learning: distributed systems, system design, DevOps
+
+---
+
+### 🏆 Competitive Programming
+
+<table>
+  <tr>
+    <td align="center"><b>🟧 LeetCode</b></td>
+    <td><b>Guardian</b> — Top 1% Worldwide • Rating <b>2135</b></td>
+    <td><a href="https://leetcode.com/u/mohamed_mokhtar_ibrahem/">@mohamed_mokhtar_ibrahem</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🟦 Codeforces</b></td>
+    <td><b>Specialist</b> — Rating <b>1400+</b></td>
+    <td><a href="https://codeforces.com/profile/Mohamed.Mokhtar">@Mohamed.Mokhtar</a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>📊 Total</b></td>
+    <td colspan="2"><b>1500+ problems solved</b></td>
+  </tr>
+</table>
 
 ---
 
@@ -40,8 +57,13 @@ Here are some ideas to get you started:
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=google&logoColor=white)
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white)
+
+**Frontend**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **Databases & Messaging**
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -56,18 +78,12 @@ Here are some ideas to get you started:
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
----
-
-### 📌 Featured Projects
-
-🔔 **Event-Driven Notification Engine** — NestJS microservice consuming RabbitMQ events, delivering notifications across Email, SMS, Push (FCM), and In-App (Socket.io) with idempotency, DLQ handling, and BullMQ-powered retries.
-
-🛒 **E-Commerce REST API** — Dual-database architecture (MongoDB + MySQL), JWT auth, Google OAuth, PDF/QR generation, and EJS admin dashboard.
-
-📝 **Exam Creation Platform** — Built with CQRS architecture for clear separation of read/write concerns.
-
-🌸 **Flower Store API + Admin Dashboard** — Full e-commerce backend with role-based access and order management.
+**Core CS**
+![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-FF6B6B?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-4ECDC4?style=for-the-badge)
+![Design Patterns](https://img.shields.io/badge/Design_Patterns-8E44AD?style=for-the-badge)
 
 ---
 
@@ -87,15 +103,14 @@ Here are some ideas to get you started:
 
 ---
 
+### 🧩 LeetCode Stats
+
 <p align="center">
-  <i>"Software architecture is about making the important things easy to change."</i>
+  <img src="https://leetcard.jacoblin.cool/mohamed_mokhtar_ibrahem?theme=dark&font=Karma&ext=heatmap" />
 </p>
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+---
+
+<p align="center">
+  <i>"First, solve the problem. Then, write the code."</i>
+</p>
