@@ -8,14 +8,14 @@
   <a href="https://leetcode.com/u/mohamed_mokhtar_ibrahem/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
   <a href="https://codeforces.com/profile/Mohamed.Mokhtar"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/mohamed-mokhtar-17a101261/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:mo.mokhtar.ibrahem@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mo.mokhtar.ibrahem@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
 
 ### 🚀 About Me
 
-- 🎓 3rd-year Information Technology student at **FCAI, Cairo University**
+- 🎓 3rd-year Computer Science student at **FCAI, Cairo University**
 - 🛠️ Building production-grade backend systems with **NestJS**, **Node.js**, and **microservices**
 - 🏆 **Competitive Programmer** — solved **1500+ problems** across platforms
 - 📚 Strong foundation in **Data Structures, Algorithms, OOP, and Design Patterns**
@@ -42,6 +42,23 @@
     <td colspan="2"><b>1500+ problems solved</b></td>
   </tr>
 </table>
+
+---
+
+### 📌 Featured Project
+
+#### 🔔 [Event-Driven Notification Engine](https://github.com/mokhtar239/Event-Driven-Notification-Engine)
+
+> A production-grade multi-channel notification microservice built with NestJS + TypeScript, RabbitMQ, Redis, BullMQ, and MongoDB.
+
+- ⚡ **Event-driven architecture** — ingests domain events from RabbitMQ and dispatches across **email, SMS, push, and in-app** channels.
+- 🧵 **Per-channel job queues** over BullMQ + Redis for fault isolation, with per-channel retry policies and a **dead-letter store** for terminal failures.
+- 🧠 **Provider-error classifier** that maps HTTP, network, and provider-specific codes into **transient vs permanent** outcomes, short-circuiting retries on unrecoverable errors.
+- 🎨 **Handlebars template engine** with **two-layer caching** (Redis + in-memory) and **SETNX-based stampede protection**, plus an admin REST API for template CRUD, preview, and render.
+- 🗄️ **MongoDB data layer** modeling notifications, delivery logs, templates, preferences, dead letters, and in-app inbox — with compound indexes and a **status FSM** for delivery tracking.
+- 🐳 **Containerized** with Docker Compose (MongoDB, Redis, RabbitMQ) and split the **realtime WebSocket gateway** onto its own port for future extraction into a standalone service.
+
+**Stack:** `NestJS` `TypeScript` `RabbitMQ` `Redis` `BullMQ` `MongoDB` `Socket.io` `Docker`
 
 ---
 
