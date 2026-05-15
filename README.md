@@ -7,8 +7,8 @@
 <p align="center">
   <a href="https://leetcode.com/u/mohamed_mokhtar_ibrahem/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
   <a href="https://codeforces.com/profile/Mohamed.Mokhtar"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/mohamed-mokhtar-17a101261/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:mo.mokhtar.ibrahem@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
@@ -84,30 +84,7 @@
 ![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-FF6B6B?style=for-the-badge)
 ![OOP](https://img.shields.io/badge/OOP-4ECDC4?style=for-the-badge)
 ![Design Patterns](https://img.shields.io/badge/Design_Patterns-8E44AD?style=for-the-badge)
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mokhtar239&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mokhtar239&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mokhtar239&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-### 🧩 LeetCode Stats
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/mohamed_mokhtar_ibrahem?theme=dark&font=Karma&ext=heatmap" />
-</p>
+![Event-Driven](https://img.shields.io/badge/Event--Driven_Architecture-F39C12?style=for-the-badge)
 
 ---
 
